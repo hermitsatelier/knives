@@ -1,6 +1,14 @@
 # The Scout's Knife
 This is a basic knife made for smaller hands and newer to knives.  The goal was to make a blade that was easy to handle, had full functionality, but reduced risk of injury.
 
+# Files
+In the [*3d*](https://github.com/hermitsatelier/knives/tree/main/scouts/3d) folder you can find the STEP, STL, and 3mf files for 3d printing your own template or modifying the file to make your own design.
+
+# Project
+See project video [here](https://www.youtube.com/watch?v=RZ0KIpcoojw).  This was a knife designed for a younger family member getting more into bush crafting and other shenanigans.
+
+<img width="500" alt="completed scout's knife" src="https://github.com/user-attachments/assets/e3724165-4c6d-461c-b61e-3b141f1c89d4" />
+
 ```stl
 solid scouts
   facet normal 0.00000 0.00000 1.00000
@@ -23315,11 +23323,3 @@ solid scouts
   endfacet
 endsolid scouts
 ```
-
-# Files
-In the [*3d*](https://github.com/hermitsatelier/knives/tree/main/scouts/3d) folder you can find the STEP, STL, and 3mf files for 3d printing your own template or modifying the file to make your own design.
-
-# Project
-See project video [here](https://www.youtube.com/watch?v=RZ0KIpcoojw).  This was a knife designed for a younger family member getting more into bush crafting and other shenanigans.
-
-<img width="500" alt="completed scout's knife" src="https://github.com/user-attachments/assets/e3724165-4c6d-461c-b61e-3b141f1c89d4" />
