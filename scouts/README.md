@@ -23322,4 +23322,4 @@ In the [*3d*](https://github.com/hermitsatelier/knives/tree/main/scouts/3d) fold
 # Project
 See project video [here](https://www.youtube.com/watch?v=RZ0KIpcoojw).  This was a knife designed for a younger family member getting more into bush crafting and other shenanigans.
 
-<img width="1500" alt="template" src="https://github.com/user-attachments/assets/c1ccdfe0-f0c9-49c7-af45-a8b32d512ad2" />
+<img width="500" alt="template" src="https://github.com/user-attachments/assets/c1ccdfe0-f0c9-49c7-af45-a8b32d512ad2" />
