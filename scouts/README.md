@@ -10,6 +10,8 @@ See project video [here](https://www.youtube.com/watch?v=RZ0KIpcoojw).  This was
 
 <img width="500" alt="completed scout's knife" src="https://github.com/user-attachments/assets/e3724165-4c6d-461c-b61e-3b141f1c89d4" />
 
+# Low Poly Model Visualizer
+(You have to open the README completely to see the object)
 ```stl
 solid scouts_plain-reduced
   facet normal 0.758 -0.652 -0.014
